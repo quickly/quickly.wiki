@@ -2,7 +2,7 @@ This is a list of NPM packages that have been tested grouped by status (working,
 
 ### Working
 
- * Package Name
+ * [lodash](https://www.npmjs.com/package/lodash)
 
 ### Partly working
 
@@ -12,4 +12,5 @@ This is a list of NPM packages that have been tested grouped by status (working,
 
 ### Broken
 
- * Package Name (reason why broken, plus any issue numbers)
+ * [url](https://www.npmjs.com/package/url)
+   * Defines `hasOwnProperty`, which conflicts with a QML global [#7]
